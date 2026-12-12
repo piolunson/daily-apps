@@ -6,6 +6,7 @@ Małe, przydatne narzędzia webowe. Jedna aplikacja dziennie. Działają w przeg
 
 | Data | Nazwa | Opis | Wersja live | Repozytorium |
 | --- | --- | --- | --- | --- |
+| 2026-12-12 | Okno | Wspólne godziny pracy w różnych strefach czasowych. Oś na dziś i jutro, czas letni wliczony. Działa offline. | [otwórz](https://piolunson.github.io/2026-12-12-okno/) | [repo](https://github.com/piolunson/2026-12-12-okno) |
 | 2026-12-11 | Sucho | Czy pranie wyschnie na balkonie? Suche okno i czas schnięcia z prognozy Open-Meteo. | [otwórz](https://piolunson.github.io/2026-12-11-sucho/) | [repo](https://github.com/piolunson/2026-12-11-sucho) |
 | 2026-12-10 | Kilowat | Kalkulator zużycia prądu: urządzenia, kilowatogodziny i koszt miesiąca. Działa offline. | [otwórz](https://piolunson.github.io/2026-12-10-kilowat/) | [repo](https://github.com/piolunson/2026-12-10-kilowat) |
 | 2026-12-09 | Farba | Kalkulator zużycia farby: metraż ścian i sufitu, litry, puszki i koszt. Offline. | [otwórz](https://piolunson.github.io/2026-12-09-farba/) | [repo](https://github.com/piolunson/2026-12-09-farba) |
