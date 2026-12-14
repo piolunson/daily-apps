@@ -6,6 +6,7 @@ Małe, przydatne narzędzia webowe. Jedna aplikacja dziennie. Działają w przeg
 
 | Data | Nazwa | Opis | Wersja live | Repozytorium |
 | --- | --- | --- | --- | --- |
+| 2026-12-14 | Opony | Porównywarka rozmiaru opon: średnica, błąd licznika, prześwit i indeks nośności. Działa offline. | [otwórz](https://piolunson.github.io/2026-12-14-opony/) | [repo](https://github.com/piolunson/2026-12-14-opony) |
 | 2026-12-13 | Gabaryt | Czy paczka wejdzie do automatu? Najmniejszy gabaryt InPost, ORLEN, Allegro, DHL, Pocztex, DPD i GLS. Działa offline. | [otwórz](https://piolunson.github.io/2026-12-13-gabaryt/) | [repo](https://github.com/piolunson/2026-12-13-gabaryt) |
 | 2026-12-12 | Okno | Wspólne godziny pracy w różnych strefach czasowych. Oś na dziś i jutro, czas letni wliczony. Działa offline. | [otwórz](https://piolunson.github.io/2026-12-12-okno/) | [repo](https://github.com/piolunson/2026-12-12-okno) |
 | 2026-12-11 | Sucho | Czy pranie wyschnie na balkonie? Suche okno i czas schnięcia z prognozy Open-Meteo. | [otwórz](https://piolunson.github.io/2026-12-11-sucho/) | [repo](https://github.com/piolunson/2026-12-11-sucho) |
