@@ -6,6 +6,7 @@ Małe, przydatne narzędzia webowe. Jedna aplikacja dziennie. Działają w przeg
 
 | Data | Nazwa | Opis | Wersja live | Repozytorium |
 | --- | --- | --- | --- | --- |
+| 2026-12-16 | Netto | Przelicznik VAT: netto, brutto i podatek. Szkic pozycji zostaje w przeglądarce. | [otwórz](https://piolunson.github.io/2026-12-16-netto/) | [repo](https://github.com/piolunson/2026-12-16-netto) |
 | 2026-12-15 | Rosa | Punkt rosy i ryzyko skroplin na szybie. Liczy offline w przeglądarce. | [otwórz](https://piolunson.github.io/2026-12-15-rosa/) | [repo](https://github.com/piolunson/2026-12-15-rosa) |
 | 2026-12-15 | Urlop | Wymiar urlopu wypoczynkowego, dni na żądanie i długie weekendy. Działa offline. | [otwórz](https://piolunson.github.io/2026-12-15-urlop/) | [repo](https://github.com/piolunson/2026-12-15-urlop) |
 | 2026-12-14 | Opony | Porównywarka rozmiaru opon: średnica, błąd licznika, prześwit i indeks nośności. Działa offline. | [otwórz](https://piolunson.github.io/2026-12-14-opony/) | [repo](https://github.com/piolunson/2026-12-14-opony) |
