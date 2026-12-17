@@ -6,6 +6,7 @@ Małe, przydatne narzędzia webowe. Jedna aplikacja dziennie. Działają w przeg
 
 | Data | Nazwa | Opis | Wersja live | Repozytorium |
 | --- | --- | --- | --- | --- |
+| 2026-12-17 | Miarka | Przelicznik kuchenny: szklanki, łyżki i uncje na gramy. Przepis na inną liczbę porcji zostaje w przeglądarce. | [otwórz](https://piolunson.github.io/2026-12-17-miarka/) | [repo](https://github.com/piolunson/2026-12-17-miarka) |
 | 2026-12-17 | Cyfra | Sumy kontrolne PESEL, NIP, REGON, dowodu osobistego i numeru rachunku. Liczy offline w przeglądarce. | [otwórz](https://piolunson.github.io/2026-12-17-cyfra/) | [repo](https://github.com/piolunson/2026-12-17-cyfra) |
 | 2026-12-16 | Netto | Przelicznik VAT: netto, brutto i podatek. Szkic pozycji zostaje w przeglądarce. | [otwórz](https://piolunson.github.io/2026-12-16-netto/) | [repo](https://github.com/piolunson/2026-12-16-netto) |
 | 2026-12-15 | Rosa | Punkt rosy i ryzyko skroplin na szybie. Liczy offline w przeglądarce. | [otwórz](https://piolunson.github.io/2026-12-15-rosa/) | [repo](https://github.com/piolunson/2026-12-15-rosa) |
