@@ -6,6 +6,7 @@ Małe, przydatne narzędzia webowe. Jedna aplikacja dziennie. Działają w przeg
 
 | Data | Nazwa | Opis | Wersja live | Repozytorium |
 | --- | --- | --- | --- | --- |
+| 2026-12-18 | Podział | Podział rachunku na osoby: pozycje, napiwek i kto komu oddaje. Szkic zostaje w przeglądarce. | [otwórz](https://piolunson.github.io/2026-12-18-podzial/) | [repo](https://github.com/piolunson/2026-12-18-podzial) |
 | 2026-12-18 | Kurs | Przelicznik walut z kursami ECB. Historia i cache offline. | [otwórz](https://piolunson.github.io/2026-12-18-kurs/) | [repo](https://github.com/piolunson/2026-12-18-kurs) |
 | 2026-12-18 | Kosz | Segregacja odpadów: wpisz rzecz i sprawdź pojemnik albo butelkomat. Działa offline. | [otwórz](https://piolunson.github.io/2026-12-18-kosz/) | [repo](https://github.com/piolunson/2026-12-18-kosz) |
 | 2026-12-17 | Miarka | Przelicznik kuchenny: szklanki, łyżki i uncje na gramy. Przepis na inną liczbę porcji zostaje w przeglądarce. | [otwórz](https://piolunson.github.io/2026-12-17-miarka/) | [repo](https://github.com/piolunson/2026-12-17-miarka) |
