@@ -6,6 +6,7 @@ Małe, przydatne narzędzia webowe. Jedna aplikacja dziennie. Działają w przeg
 
 | Data | Nazwa | Opis | Wersja live | Repozytorium |
 | --- | --- | --- | --- | --- |
+| 2026-12-20 | Słownie | Kwota w złotych zapisana słowami na fakturę i do umowy. Odmiana złotego i grosza. Działa offline. | [otwórz](https://piolunson.github.io/2026-12-20-slownie/) | [repo](https://github.com/piolunson/2026-12-20-slownie) |
 | 2026-12-19 | Pensja | Ile zostaje z wynagrodzenia brutto na umowie o pracę w 2026. Zaliczka, składki i koszt pracodawcy. | [otwórz](https://piolunson.github.io/2026-12-19-pensja/) | [repo](https://github.com/piolunson/2026-12-19-pensja) |
 | 2026-12-19 | Sen | Planer cykli snu i pozostałej kofeiny. Ustawienia zostają w przeglądarce. | [otwórz](https://piolunson.github.io/2026-12-19-sen/) | [repo](https://github.com/piolunson/2026-12-19-sen) |
 | 2026-12-18 | Podział | Podział rachunku na osoby: pozycje, napiwek i kto komu oddaje. Szkic zostaje w przeglądarce. | [otwórz](https://piolunson.github.io/2026-12-18-podzial/) | [repo](https://github.com/piolunson/2026-12-18-podzial) |
