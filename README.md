@@ -6,6 +6,7 @@ Małe, przydatne narzędzia webowe. Jedna aplikacja dziennie. Działają w przeg
 
 | Data | Nazwa | Opis | Wersja live | Repozytorium |
 | --- | --- | --- | --- | --- |
+| 2026-12-21 | Klucz | Generator haseł z polskich słów i ze znaków. Liczy w przeglądarce, nic nie wysyła. | [otwórz](https://piolunson.github.io/2026-12-21-klucz/) | [repo](https://github.com/piolunson/2026-12-21-klucz) |
 | 2026-12-21 | Odsetki | Odsetki za spóźnioną zapłatę: ustawowe, maksymalne i handlowe, dzień po dniu. Kurs euro rekompensaty z NBP. | [otwórz](https://piolunson.github.io/2026-12-21-odsetki/) | [repo](https://github.com/piolunson/2026-12-21-odsetki) |
 | 2026-12-20 | Słownie | Kwota w złotych zapisana słowami na fakturę i do umowy. Odmiana złotego i grosza. Działa offline. | [otwórz](https://piolunson.github.io/2026-12-20-slownie/) | [repo](https://github.com/piolunson/2026-12-20-slownie) |
 | 2026-12-19 | Pensja | Ile zostaje z wynagrodzenia brutto na umowie o pracę w 2026. Zaliczka, składki i koszt pracodawcy. | [otwórz](https://piolunson.github.io/2026-12-19-pensja/) | [repo](https://github.com/piolunson/2026-12-19-pensja) |
