@@ -6,6 +6,7 @@ Małe, przydatne narzędzia webowe. Jedna aplikacja dziennie. Działają w przeg
 
 | Data | Nazwa | Opis | Wersja live | Repozytorium |
 | --- | --- | --- | --- | --- |
+| 2026-12-24 | Imieniny | Kalendarz imienin: kto obchodzi dziś, wyszukiwanie imienia i lista obserwowanych. Działa offline. | [otwórz](https://piolunson.github.io/2026-12-24-imieniny/) | [repo](https://github.com/piolunson/2026-12-24-imieniny) |
 | 2026-12-24 | Tempo | Kalkulator tempa biegu: czas, dystans, prognoza na inne starty i rozpiska odcinków. Działa offline. | [otwórz](https://piolunson.github.io/2026-12-24-tempo/) | [repo](https://github.com/piolunson/2026-12-24-tempo) |
 | 2026-12-21 | BMI | Kalkulator wskaźnika masy ciała z lokalną historią pomiarów. Działa offline. | [otwórz](https://piolunson.github.io/2026-12-21-bmi/) | [repo](https://github.com/piolunson/2026-12-21-bmi) |
 | 2026-12-21 | Klucz | Generator haseł z polskich słów i ze znaków. Liczy w przeglądarce, nic nie wysyła. | [otwórz](https://piolunson.github.io/2026-12-21-klucz/) | [repo](https://github.com/piolunson/2026-12-21-klucz) |
