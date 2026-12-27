@@ -6,6 +6,7 @@ Małe, przydatne narzędzia webowe. Jedna aplikacja dziennie. Działają w przeg
 
 | Data | Nazwa | Opis | Wersja live | Repozytorium |
 | --- | --- | --- | --- | --- |
+| 2026-12-27 | Złota | Wschód, zachód, złota i niebieska godzina dla wybranego miasta. Miasta z listy działają offline. | [otwórz](https://piolunson.github.io/2026-12-27-zlota/) | [repo](https://github.com/piolunson/2026-12-27-zlota) |
 | 2026-12-26 | Wtyczka | Jaki adapter i czy napięcie pasuje do ładowarki albo suszarki. Działa offline. | [otwórz](https://piolunson.github.io/2026-12-26-wtyczka/) | [repo](https://github.com/piolunson/2026-12-26-wtyczka) |
 | 2026-12-26 | Hałas | Dzienna dawka hałasu: poziom równoważny, procent limitu i czas do progów BHP. Działa offline. | [otwórz](https://piolunson.github.io/2026-12-26-halas/) | [repo](https://github.com/piolunson/2026-12-26-halas) |
 | 2026-12-25 | Cykl | Spis abonamentów: koszt miesięczny, roczny i płatności na 30 dni. Działa offline. | [otwórz](https://piolunson.github.io/2026-12-25-cykl/) | [repo](https://github.com/piolunson/2026-12-25-cykl) |
