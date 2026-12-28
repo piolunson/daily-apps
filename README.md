@@ -6,6 +6,7 @@ Małe, przydatne narzędzia webowe. Jedna aplikacja dziennie. Działają w przeg
 
 | Data | Nazwa | Opis | Wersja live | Repozytorium |
 | --- | --- | --- | --- | --- |
+| 2026-12-28 | Znaki | Licznik znaków i części SMS. Polskie znaki skracają wiadomość ze 160 do 70. Działa offline. | [otwórz](https://piolunson.github.io/2026-12-28-znaki/) | [repo](https://github.com/piolunson/2026-12-28-znaki) |
 | 2026-12-27 | Dieta | Dieta i ryczałty podróży służbowej: kraj, zagranica, nocleg i kilometrówka. | [otwórz](https://piolunson.github.io/2026-12-27-dieta/) | [repo](https://github.com/piolunson/2026-12-27-dieta) |
 | 2026-12-27 | Złota | Wschód, zachód, złota i niebieska godzina dla wybranego miasta. Miasta z listy działają offline. | [otwórz](https://piolunson.github.io/2026-12-27-zlota/) | [repo](https://github.com/piolunson/2026-12-27-zlota) |
 | 2026-12-26 | Wtyczka | Jaki adapter i czy napięcie pasuje do ładowarki albo suszarki. Działa offline. | [otwórz](https://piolunson.github.io/2026-12-26-wtyczka/) | [repo](https://github.com/piolunson/2026-12-26-wtyczka) |
