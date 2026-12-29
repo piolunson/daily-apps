@@ -6,6 +6,7 @@ Małe, przydatne narzędzia webowe. Jedna aplikacja dziennie. Działają w przeg
 
 | Data | Nazwa | Opis | Wersja live | Repozytorium |
 | --- | --- | --- | --- | --- |
+| 2026-12-29 | Odbitka | Czy zdjęcie wystarczy na odbitkę? DPI, kadrowanie i standardowe formaty. Działa offline. | [otwórz](https://piolunson.github.io/2026-12-29-odbitka/) | [repo](https://github.com/piolunson/2026-12-29-odbitka) |
 | 2026-12-28 | Kabel | Kalkulator spadku napięcia: jaki przekrój utrzyma limit i ile watów zamieni się w ciepło. Działa offline. | [otwórz](https://piolunson.github.io/2026-12-28-kabel/) | [repo](https://github.com/piolunson/2026-12-28-kabel) |
 | 2026-12-28 | Znaki | Licznik znaków i części SMS. Polskie znaki skracają wiadomość ze 160 do 70. Działa offline. | [otwórz](https://piolunson.github.io/2026-12-28-znaki/) | [repo](https://github.com/piolunson/2026-12-28-znaki) |
 | 2026-12-27 | Dieta | Dieta i ryczałty podróży służbowej: kraj, zagranica, nocleg i kilometrówka. | [otwórz](https://piolunson.github.io/2026-12-27-dieta/) | [repo](https://github.com/piolunson/2026-12-27-dieta) |
