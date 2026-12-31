@@ -6,6 +6,7 @@ Małe, przydatne narzędzia webowe. Jedna aplikacja dziennie. Działają w przeg
 
 | Data | Nazwa | Opis | Wersja live | Repozytorium |
 | --- | --- | --- | --- | --- |
+| 2026-12-31 | Opał | Przelicznik drewna opałowego: metr przestrzenny, kubik, energia i koszt sezonu. Działa offline. | [otwórz](https://piolunson.github.io/2026-12-31-opal/) | [repo](https://github.com/piolunson/2026-12-31-opal) |
 | 2026-12-30 | Siew | Kalendarz siewu warzyw: kiedy siać i wysadzać względem przymrozków w okolicy. Działa offline. | [otwórz](https://piolunson.github.io/2026-12-30-siew/) | [repo](https://github.com/piolunson/2026-12-30-siew) |
 | 2026-12-29 | Odbitka | Czy zdjęcie wystarczy na odbitkę? DPI, kadrowanie i standardowe formaty. Działa offline. | [otwórz](https://piolunson.github.io/2026-12-29-odbitka/) | [repo](https://github.com/piolunson/2026-12-29-odbitka) |
 | 2026-12-28 | Kabel | Kalkulator spadku napięcia: jaki przekrój utrzyma limit i ile watów zamieni się w ciepło. Działa offline. | [otwórz](https://piolunson.github.io/2026-12-28-kabel/) | [repo](https://github.com/piolunson/2026-12-28-kabel) |
