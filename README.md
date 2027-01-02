@@ -6,6 +6,7 @@ Małe, przydatne narzędzia webowe. Jedna aplikacja dziennie. Działają w przeg
 
 | Data | Nazwa | Opis | Wersja live | Repozytorium |
 | --- | --- | --- | --- | --- |
+| 2027-01-02 | Mieszanka | Ile oleju wlać do benzyny w pilarce, kosie albo skuterze 2T. Napis na kanister i data zużycia. Działa offline. | [otwórz](https://piolunson.github.io/2027-01-02-mieszanka/) | [repo](https://github.com/piolunson/2027-01-02-mieszanka) |
 | 2027-01-01 | Alergen | Sprawdź 14 alergenów UE na etykiecie: wklej skład albo znajdź produkt. Lista unikanych zostaje w przeglądarce. | [otwórz](https://piolunson.github.io/2027-01-01-alergen/) | [repo](https://github.com/piolunson/2027-01-01-alergen) |
 | 2026-12-31 | Opał | Przelicznik drewna opałowego: metr przestrzenny, kubik, energia i koszt sezonu. Działa offline. | [otwórz](https://piolunson.github.io/2026-12-31-opal/) | [repo](https://github.com/piolunson/2026-12-31-opal) |
 | 2026-12-30 | Siew | Kalendarz siewu warzyw: kiedy siać i wysadzać względem przymrozków w okolicy. Działa offline. | [otwórz](https://piolunson.github.io/2026-12-30-siew/) | [repo](https://github.com/piolunson/2026-12-30-siew) |
